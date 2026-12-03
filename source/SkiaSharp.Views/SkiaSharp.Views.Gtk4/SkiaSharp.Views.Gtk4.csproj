@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>$(TFMCurrent)</TargetFrameworks>
+    <TargetFramework>net11.0</TargetFramework>
     <RootNamespace>SkiaSharp.Views.Gtk</RootNamespace>
     <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
     <SignAssembly>false</SignAssembly>
@@ -10,14 +10,12 @@
     <PackageTags>gtk;gtk4;gircore</PackageTags>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="GirCore.Gtk-4.0" Version="0.7.0" />
+    <PackageReference Include="GirCore.Gtk-4.0" Version="0.8.1" />
+    <PackageReference Include="SkiaSharp" Version="4.159.0" />
+    <PackageReference Include="SkiaSharp.Views.Desktop.Common" Version="4.159.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\..\binding\SkiaSharp\SkiaSharp.csproj" />
-    <ProjectReference Include="..\SkiaSharp.Views.Desktop.Common\SkiaSharp.Views.Desktop.Common.csproj" />
-  </ItemGroup>
-  <ItemGroup>
-    <InternalsVisibleTo Include="SkiaSharp.Views.Gtk4.Tests" />
-    <Compile Include="..\SkiaSharp.Views.Shared\Properties\SkiaSharpViewsAssemblyInfo.cs" Link="Properties\SkiaSharpViewsAssemblyInfo.cs" />
+    <InternalsVisibleTo Include="SkiaSharp.Views.Gtk4.Tests" IncludeAssets="all" />
+    <!--<Compile Include="..\SkiaSharp.Views.Shared\Properties\SkiaSharpViewsAssemblyInfo.cs" Link="Properties\SkiaSharpViewsAssemblyInfo.cs" />-->
   </ItemGroup>
 </Project>
